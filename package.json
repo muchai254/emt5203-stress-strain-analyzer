@@ -1,0 +1,12 @@
+{
+  "name": "emt5203-stress-strain-analyzer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "2D stress & strain rosette analysis web app (EMT 5203)",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "start": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
