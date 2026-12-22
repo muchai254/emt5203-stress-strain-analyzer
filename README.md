@@ -195,6 +195,3 @@ The site is plain static files served from the repository root (`.nojekyll` disa
 Settings → Pages → *Deploy from a branch* → `main` / `(root)`.
 Alternatives that need no changes: Netlify, Vercel or Cloudflare Pages (static site, no build command, publish directory `/`).
 
-## AI-assisted development
-
-This project was built with AI assistance, which the brief permits. All equations, conventions and validation values are documented above. Each validation case is worked step by step in this README, so it can be checked independently of the code.
